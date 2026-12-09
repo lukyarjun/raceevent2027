@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Race Lari 2027</title>
+<meta name="claude:search" content="Tracker kalender race lari Indonesia 2027: daftar 140+ marathon, half marathon dan fun run, peta lokasi per daerah, halaman detail tiap race dengan tautan situs, prediksi war tiket, dan penanda race yang sudah diamankan. Mirip jadwal lari atau running calendar.">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#0f172a;--mut:#64748b;--line:#e3e7ee;--chip:#eef1f6;--pick:#5b4bff;--maj:#f59e0b;--sec:#10b981;--sea:#eaf0f7;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1020;--card:#131a2e;--ink:#e8ecf6;--mut:#8b97b3;--line:#232c47;--chip:#1b2440;--sea:#10172b}}
+:root[data-theme="dark"]{--bg:#0b1020;--card:#131a2e;--ink:#e8ecf6;--mut:#8b97b3;--line:#232c47;--chip:#1b2440;--sea:#10172b}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit;text-decoration:none}.w{max-width:1000px;margin:0 auto;padding:0 16px 48px}
+header{padding:28px 0 10px}h1{font-size:30px;letter-spacing:-.03em;margin:0;font-weight:800}h1 span{color:var(--pick)}.sub{color:var(--mut);font-size:13px;margin-top:4px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:2px;overflow-x:auto;border-bottom:1px solid var(--line);margin:0 -16px;padding:0 16px}
+nav a{padding:12px 14px;font-size:13.5px;font-weight:600;color:var(--mut);border-bottom:2px solid transparent;white-space:nowrap}nav a.on{color:var(--ink);border-color:var(--pick)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:18px 0}.st{padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.st b{display:block;font-size:24px;letter-spacing:-.02em}.st span{font-size:11.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.ctl input,.ctl select{padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-size:14px}.ctl input[type=search]{flex:1;min-width:170px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:12px;overflow:hidden}.seg button{border:0;background:var(--card);color:var(--mut);padding:9px 12px;font:inherit;font-size:13px;cursor:pointer}.seg button.on{background:var(--ink);color:var(--bg)}
+.lg{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--mut);margin:4px 0 8px}.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--mut);margin:26px 0 8px;display:flex;justify-content:space-between}
+.r{display:grid;grid-template-columns:62px 1fr auto;gap:12px;align-items:center;padding:12px 14px;margin:6px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;cursor:pointer;transition:transform .12s,border-color .12s}
+.r:hover{transform:translateY(-1px);border-color:var(--mut)}.r .d{font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace}.r.P .d{color:var(--mut);font-weight:500}
+.r.K{box-shadow:inset 3px 0 0 var(--pick)}.r.M{box-shadow:inset 3px 0 0 var(--maj)}.r.KM{box-shadow:inset 3px 0 0 var(--pick),inset 6px 0 0 var(--maj)}
+.n{font-weight:650}.mt{font-size:12.5px;color:var(--mut)}.w2{font-size:12.5px;margin-top:3px}
+.tg{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.04em;border-radius:99px;padding:1px 8px;margin-left:6px;vertical-align:1px;color:#fff}.tg.p{background:var(--pick)}.tg.o{background:var(--maj);color:#241600}.tg.g{background:var(--sec)}
+.ck{width:26px;height:26px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:transparent;font-size:14px;line-height:23px;text-align:center;cursor:pointer}.ck.on{background:var(--sec);border-color:var(--sec);color:#fff}.ck.q{border-style:dashed;border-color:var(--sec);color:var(--sec)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font-size:12.5px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);background:var(--card)}.chip i{font-style:normal;color:var(--mut);margin-left:5px}.chip.K{background:var(--pick);border-color:var(--pick);color:#fff}.chip.K i{color:#dcd8ff}.chip.M{background:var(--maj);border-color:var(--maj);color:#241600}.chip.M i{color:#5b3a00}.chip.KM{background:var(--pick);border-color:var(--maj);box-shadow:0 0 0 2px var(--maj);color:#fff}.chip.KM i{color:#dcd8ff}.chip.P{border-style:dashed}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0;font-size:14px}.box ul{margin:6px 0 0;padding-left:18px}.box li{margin:4px 0}
+.back{display:inline-block;margin:18px 0 6px;font-size:13px;color:var(--mut)}.hero{padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--card)}.hero h1{font-size:26px}
+.fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}.fx div{padding:10px 12px;border-radius:12px;background:var(--chip)}.fx small{display:block;font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}.fx b{font-size:14px}
+.btn{display:inline-block;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;font-size:14px;font-family:inherit;cursor:pointer;margin:4px 6px 4px 0}.btn.pri{background:var(--pick);border-color:var(--pick);color:#fff}.btn.sec{background:var(--sec);border-color:var(--sec);color:#fff}
+.map{background:var(--sea);border:1px solid var(--line);border-radius:16px;overflow:hidden}.map svg{display:block;width:100%;height:auto}.map text{font:700 8px sans-serif;fill:#fff;pointer-events:none}.map a{cursor:pointer}
+.reg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}.rg{padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.rg b{font-size:22px}.rg span{display:block;font-size:12px;color:var(--mut)}
+.row{display:flex;justify-content:space-between;gap:10px;padding:7px 10px;border-radius:10px;font-size:13.5px;cursor:pointer}.row:hover{background:var(--chip)}.row small{color:var(--mut)}.row.K{border-left:3px solid var(--pick)}.row.M{border-left:3px solid var(--maj)}.row.KM{border-left:3px solid var(--pick);box-shadow:inset 0 0 0 1px var(--maj)}
+.sx{overflow-x:auto;border:1px solid var(--line);border-radius:14px}table{width:100%;border-collapse:collapse;font-size:13px;background:var(--card)}th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}tr.lk{cursor:pointer}tr.lk:hover{background:var(--chip)}.sc{color:var(--pick);letter-spacing:2px;white-space:nowrap}
+.bars{display:flex;align-items:flex-end;gap:6px;height:130px;margin-top:8px}.bars div{flex:1;text-align:center;font-size:11px;color:var(--mut)}.bars i{display:block;border-radius:6px 6px 0 0;background:var(--chip);margin-bottom:3px}.bars i.top{background:var(--pick)}
+@media(max-width:560px){.r{grid-template-columns:52px 1fr auto}h1{font-size:25px}}
+</style>
+</head>
+<body><div class="w">
+<header><h1>Race Lari <span>2027</span></h1><div class="sub">Data per <b id="upd"></b> · ~ = perkiraan dari pola 2026 · klik race untuk detail dan tautan resmi</div></header>
+<nav id="nav"><a href="#kalender">Kalender</a><a href="#peta">Peta</a><a href="#daerah">Daerah</a><a href="#war">Prediksi war</a><a href="#update">Update</a></nav>
+<main id="v"></main>
+</div>
+<script>
+const UPD="9 Des 2026";
+const REG={SUM:"Sumatra",JBR:"DKI–Banten–Jabar",JTG:"Jateng–DIY",JTM:"Jawa Timur",BNT:"Bali–Nusa Tenggara",KAL:"Kalimantan",SUL:"Sulawesi",LAIN:"Multi kota / belum jelas"};
+const RC={SUM:"#3b82f6",JBR:"#10b981",JTG:"#84cc16",JTM:"#8b5cf6",BNT:"#06b6d4",KAL:"#a8a29e",SUL:"#f43f5e",LAIN:"#94a3b8"};
+const MN=["","Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"];
+const LOG=["<b>Jakim</b>: HM Anda tercatat secure. Early bird dibuka 5 Nov (sempat error, dibuka ulang 20.30); umum dibuka setelah kuota EB habis, internasional 1–30 Des. Status kuota EB tidak terverifikasi.","<b>Mangkunegaran Run</b>: resmi 18 Apr 2027 (Permata Bank MNRN 2027, bersertifikat AIMS), start Stadion Manahan, finis Pura Mangkunegaran. EB 7–13 Des (diskon 20% kartu/debit Permata): HM Rp520rb, 10K Rp360rb, 5K Rp280rb; reguler mulai 14 Des: HM Rp650rb, 10K Rp450rb, 5K Rp350rb (+Rp5rb). HM Anda tercatat secure.","<b>Jakarta One Running Series</b>: pilih tahap yang Anda ambil langsung di halaman detail (Utara 17 Jan, Barat 21 Mar, Timur 25 Apr, Pusat 6 Jun); pilihan tersimpan di akun Anda.","<b>Digiland Run</b>: 20–30 Mei 2027 di GBK (kanal Pemprov DKI, label World Athletics), hari lomba belum jelas; pre-sale belum diumumkan.","<b>Jogmar</b>: 20 Jun 2027 (AIMS), 5K–full marathon; pendaftaran belum dibuka.","<b>Maybank</b>: tanggal & format 2027 diumumkan Jan 2027; presale lewat Maybank GIFT, voucher estimasi minggu ke-4 Apr, penukaran 1–28 Mei 2027.","Tanggal baru dari kalender: Bromo Marathon 5 Sep, Alfamart Run 17 Okt, JRF 21–24 Okt, Makassar HM 28–30 Mei, Majalengka HM 18 Jul, Lake Toba Run 8 Agu.","Halaman ini sekarang memuat seluruh isi infografis PDF: kalender, peta, daftar per daerah, prediksi war."];
+const D=`NLC Borobudur 10K|1|3|O|O|JTG|Magelang|10K
+Solo Berlari Gapuro to Gapuro|1|3|O|O|JTG|Surakarta|17K
+Yogyakarta City 10K Race|1|10|O|O|JTG|Yogyakarta|10K
+Royal Fun Run Trawas|1|10|O|O|JTM|Mojokerto|5K
+Terrablue Run|1|10|O|O|JBR|Depok|5K
+Bali 10K|1|10|O|O|BNT|Bangli|5K·10K
+HIPMI Gresik Run Fest|1|10|O|O|JTM|Gresik|5K·10K
+Slow Jogging Indonesia|1|10|O|O|JTG|Sleman|5K
+Ciletuh Geopark Run|1|17|O|O|JBR|Sukabumi|5K·10K·21K
+Banka Run Fest|1|17|O|O|SUM|Belitung|5K·10K·21K
+HOKIbank Run|1|17|O|O|BNT|Denpasar|5K·10K
+Gajah Run|1|17|O|O|JTM|Surabaya|2.5K·5K·10K
+Jakarta One Running Series: Jakarta Utara|1|17|O|O|JBR|Jakarta Utara|5K|Tahap yang Anda ambil belum disebut|?
+eLBe Run|1|17|O|O|JTG|Cilacap|6K·10K
+Unicare Circle Sunrise Run|1|17|O|O|BNT|Denpasar|5K
+Gardena Celebrace|1|17|O|O|JTG|Yogyakarta|5K·10K
+Tak Sabar Run|1|17|O|O|SUM|Batam|5K
+Sprin Run|1|17|O|O|JTG|Kab. Semarang|5K·10K
+Charity Run Lions Club Pekanbaru|1|17|O|O|SUM|Pekanbaru|5K·10K
+Indonesia Women Half Marathon|1|17|O|O|JBR|Jakarta Pusat|21K
+Deepublish Fun Run|1|17|O|O|JTG|Sleman|5K
+KHM Run|1|17|O|O|JTM|Lumajang|6K
+Night Beat Run Kediri|1|23|O|O|JTM|Kediri|5K
+Maarif Healthy Fest Vol. 2|1|23|O|O|JTM|Blitar|5K
+Chernival Unity Run|1|23|O|O|JTM|Surabaya|Fun run
+Jakarta Ladies Run|1|23|O|O|JBR|Jakarta|5K
+EMBA JETBUS Run Malang|1|24|O|O|JTM|Malang|10K
+Batam Fun Run 7.8K|1|24|O|O|SUM|Batam|7.8K
+Run Ocan Sport Indonesia|1|24|O|O|JBR|Majalengka|5K·10K
+Luwes Fun Run|1|24|O|O|JTG|Boyolali|6K
+Arutmin Borneo Run|1|24|O|O|KAL|Banjarbaru|5K·10K
+Jakarta Party Run|1|24|O|O|JBR|Jakarta|5K
+Maju Run|1|24|O|O|JTM|Madiun|5K·10K
+MR.D.I.Y. Run Yogyakarta|1|24|O|O|JTG|Klaten|5K·10K·21K
+YBB 6K Fun Run|1|30|O|O|KAL|Balikpapan|2K·6K
+Basel Run|1|30|O|O|SUM|Bangka Selatan|5K
+Pontianak City Run|1|31|O|M|KAL|Pontianak|5K·10K·21K·42K
+Sincia Run|1|31|O|O|JTM|Surabaya|5K
+City by Cities Series Semarang|1|31|O|O|JTG|Semarang|5K
+Run the Island|1|31|O|O|BNT|Badung|5K·10K
+Hello Run|1|31|O|O|JBR|Kab. Bekasi|5K
+EXALTA Funrun|1|31|O|O|JBR|Kab. Bogor|Fun run
+Srengat Fun Run|1|31|O|O|JTM|Kab. Blitar|5K
+Brotoseno Run|1|31|O|O|JTM|Nganjuk|5K·10K
+JEC Run|1|31|O|O|JTG|Bantul|3K·5K·10K
+Holistic Nature Run|1|31|O|O|JBR|Purwakarta|6K
+BTN Run|1|~Jan|P|O|JBR|Jakarta|—
+Jatim Half Marathon|2|~awal|P|O|JTM|Surabaya|21K
+Sanur Bali International Half Marathon|2|7|O|O|BNT|Denpasar|5K·10K·21K
+Sumatera Ekspres Musi Run|2|7|O|O|SUM|Palembang|5K
+Solo Imlek Run|2|7|O|O|JTG|Surakarta|5K
+Jakarta One Running Series: Jakarta Barat|3|21|O|O|JBR|Jakarta Barat|5K|Tahap yang Anda ambil belum disebut|?
+Jakarta Vibes Run|3|21|O|O|JBR|Jakarta Pusat|5K
+Party Run Fest Blitar|3|28|O|O|JTM|Blitar|5K
+Party Run Semarang|4|4|O|O|JTG|Semarang|5K
+Tring! Golden Run|4|4|O|O|JBR|Jakarta|5K·10K
+Night Beat Run Malang|4|10|O|O|JTM|Malang|5K
+Belitong Geopark Run|4|18|O|O|SUM|Belitung|5K·10K·21K
+Mangkunegaran Run (Permata Bank MNRN)|4|18|O|KM|JTG|Surakarta|5K·10K·21K|Reguler mulai 14 Des · HM Rp650rb, 10K Rp450rb, 5K Rp350rb · AIMS|1
+Tugu Muda Marathon|4|24|O|M|JTG|Semarang|5K·10K·21K·42K
+Jakarta One Running Series: Jakarta Timur|4|25|O|O|JBR|Jakarta Timur|5K|Tahap yang Anda ambil belum disebut|?
+Borneo Half Marathon|4|~akhir|P|O|KAL|Samarinda|21K
+Adhyaksa International Run|4|~akhir|P|O|BNT|Bali|—
+Milo Yogyakarta|4|~akhir|P|K|JTG|Yogyakarta|—
+PGRI Run & Fun Walk|5|2|O|O|JBR|Bandung|5K
+Bandung Vibes Run|5|2|O|O|JBR|Bandung|5K
+Haier Women’s Day Run|5|2|O|O|JBR|Jakarta Pusat|10K
+Bogorun|5|~awal|P|O|JBR|Bogor|—
+Kediri Half Marathon|5|~tengah|P|O|JTM|Kediri|21K
+Telkomsel Digiland Run|5|20–30|O|KM|JBR|Jakarta (GBK)|5K·10K·21K|Hari lomba belum jelas · pre-sale belum diumumkan (2026: 12 Des 14.00)
+Makassar Half Marathon|5|28–30|O|M|SUL|Makassar|21K·42K
+BFI Run|5|30|O|O|JBR|Tangerang|5K·10K
+Jakarta One Running Series: Jakarta Pusat|6|6|O|O|JBR|Jakarta Pusat|5K|Tahap yang Anda ambil belum disebut|?
+Jakarta International Marathon (Jakim)|6|12–13|O|KM|JBR|Jakarta (Monas–GBK)|5K·10K·21K·42K|Early bird dibuka 5 Nov · umum setelah EB habis · intl 1–30 Des|1
+Mandiri Jogja Marathon (Jogmar)|6|20|O|KM|JTG|Sleman (Prambanan)|5K·10K·21K·42K|Pendaftaran belum dibuka (2026: Livin’ Sukha, Feb)
+Tangerang City Run Festival|6|27|O|O|JBR|Tangerang|5K
+Run4U|6|~awal|P|O|JBR|Tangerang Selatan|—
+Lombok Timur Half Marathon|6|~Jun|P|O|BNT|Lombok Timur|21K
+Majalengka Half Marathon|7|18|O|O|JBR|Majalengka|5K·10K·21K
+Jakarta Color Run Festival|7|25|O|O|JBR|Jakarta|Fun run
+Pocari Sweat Run Lombok|7|~tengah|P|K|BNT|Mandalika, Lombok|—
+Milo Bandung|7|~tengah|P|K|JBR|Bandung|—
+Smartfren Run|7|~awal|P|O|JBR|Jakarta|21K
+FENTURUN Balikpapan|7|~Jul|P|O|KAL|Balikpapan|—
+Duraking Airforce Run|7|~akhir|P|O|JBR|Bandung|—
+Indomaret Fun Run (seri kota)|7|~Jun–Sep|P|K|LAIN|Multi kota|—
+Lake Toba Run|8|8|O|O|SUM|Toba|5K·10K·21K
+Maybank Marathon|8|~akhir|P|KM|BNT|Gianyar, Bali|10K·21K·42K|Tanggal & format diumumkan Jan 2027 · presale lewat Maybank GIFT (voucher ±minggu ke-4 Apr)
+Merdeka Run|8|~akhir|P|O|LAIN|Belum jelas|—
+Milo Surabaya|8|~awal|P|K|JTM|Surabaya|—
+Titan Run|8|~tengah|P|O|JBR|Tangerang Selatan|—
+JCO Run|8|~akhir|P|O|JBR|Tangerang Selatan|—
+Awal Bros Half Marathon|8|~Agu|P|O|SUM|Pekanbaru|21K
+Bromo Marathon|9|5|O|M|JTM|Probolinggo|5K·10K·21K·42K
+JETE Run|9|5|O|O|JTM|Surabaya|5K·10K
+Run’nShine|9|18|O|O|JTG|Yogyakarta|5K·10K
+Solo Run Fest|9|26|O|O|JTG|Surakarta|5K·10K·21K
+Pocari Sweat Run Bandung|9|~tengah|P|KM|JBR|Bandung|—
+Milo Jakarta 10K|9|~tengah|P|KM|JBR|Jakarta (GBK)|—
+Surabaya Orthopedic HM|9|~tengah|P|O|JTM|Surabaya|21K
+Garmin Run Asia Series|9|~tengah|P|O|JBR|Tangerang Selatan|—
+Alfamart Run|10|17|O|K|JBR|Jakarta Pusat|5K·10K
+Jakarta Running Festival (JRF)|10|21–24|O|KM|JBR|Jakarta (GBK)|5K·10K·21K·42K|Early bird per jarak ~Feb (pola 2026)
+Surabaya ISOPLUS Marathon|10|~awal|P|M|JTM|Surabaya|42K
+Malioboro Run|10|~awal|P|O|JTG|Yogyakarta|—
+Crystalin Run Xperience|10|~awal|P|O|JBR|Jakarta (GBK)|—
+UI Half Marathon|10|~tengah|P|O|JBR|Depok|5K·10K·21K
+Victoria Run BSD|10|~tengah|P|O|JBR|Tangerang Selatan|—
+910Nineten Race|10|~tengah|P|O|JBR|Tangerang (BSD)|—
+UKSW Salatiga 10K|10|~tengah|P|O|JTG|Salatiga|10K
+IHGMA Run|10|~tengah|P|O|JTM|Surabaya|21K
+Aneka Jaya Run|10|~tengah|P|O|JTG|Semarang|—
+Minang Geopark Run|11|~awal|P|O|SUM|Sumatera Barat|—
+Siak Half Marathon|11|~awal|P|O|SUM|Siak|21K
+PLN Electric Run|11|~awal|P|K|JBR|Tangerang (BSD)|5K·10K·21K
+BayRun for Charity|11|~awal|P|O|JBR|Jakarta (GBK)|—
+Woman Warrior Run|11|~awal|P|O|JTM|Surabaya|—
+Wakatobi Biosphere Run|11|~awal|P|O|SUL|Wakatobi|—
+Earth Run Samarinda|11|~awal|P|O|KAL|Samarinda|—
+Disney Run Jakarta|11|~tengah|P|O|JBR|Tangerang|—
+Bormar (Borobudur Marathon)|11|~tengah|P|KM|JTG|Magelang|10K·21K·42K|Ballot ±Jul (pola 2026)
+Guardian Run|11|~tengah|P|KM|JBR|Jakarta (GBK)|—
+Summarecon Bandung Run Fest|11|~akhir|P|O|JBR|Bandung|—
+Indomaret Run|11|~akhir|P|K|JBR|Tangerang (PIK2)|—
+Astra Half Marathon|11|~akhir|P|K|JBR|Tangerang (BSD)|21K
+Mandiri Bintan Marathon|11|~akhir|P|M|SUM|Bintan (Lagoi)|42K
+Prambanan Heritage Run|11|~akhir|P|O|JTG|Sleman|—
+Purwokerto Village Run|11|~akhir|P|O|JTG|Purwokerto|—
+Kulon Progo Half Marathon|11|~akhir|P|O|JTG|Kulon Progo|21K
+Capital Market Run|11|~akhir|P|O|JBR|Jakarta|—
+Kolaka Half Marathon|11|~Nov|P|O|SUL|Kolaka|21K
+Pertamina Eco RunFest|12|~awal|P|KM|JBR|Jakarta|5K·10K·21K
+UI Ultra (kategori marathon)|12|~awal|P|M|JBR|Depok (Kampus UI)|21K·42K
+BCA CitraLand Marathon|12|~awal|P|M|JTM|Surabaya|42K
+NusantaRun Bali|12|~awal|P|O|BNT|Bali|—
+Garuda Eco Running Fest|12|~awal|P|O|JBR|Jakarta|—
+Industropolis Run|12|~awal|P|O|JTG|Jawa Tengah|—
+Jogja Heritage Fun Run|12|~awal|P|O|JTG|Yogyakarta|—
+Semarang 10K|12|~tengah|P|O|JTG|Semarang|10K
+SedulurRun Surabaya|12|~tengah|P|O|JTM|Surabaya|—
+Metland Run for Fun|12|~tengah|P|O|JBR|Bekasi|—
+Kebumen Half Marathon|12|~tengah|P|O|JTG|Kebumen|21K
+Mandalika Last Sunday Run|12|~akhir|P|O|BNT|Mandalika, Lombok|—`.split("\n").map(l=>{const a=l.split("|");return{n:a[0],m:+a[1],d:a[2],s:a[3],t:a[4],r:a[5],c:a[6],k:a[7],w:a[8]||"",x:a[9]||""}});
+
+// kapan|race|jalur|catatan|sulit|yakin
+const W=`5 Nov 2026 · 17.00 (sudah)|Jakim|jakim.id · EB terbatas, umum setelah EB habis, intl 1–30 Des|Anda sudah secure HM · EB sempat error saat dibuka|4|RESMI
+7–13 Des 2026 (EB) · 14 Des (reguler)|Mangkunegaran Run|mangkunegaranrun.id · EB diskon 20% kartu/debit Permata|HM Rp520rb EB / Rp650rb reguler · Anda sudah secure HM|5|RESMI
+~12 Des · 14.00 (presale)|Digiland Run|MyTelkomsel / digiland.co.id · Telkomsel Poin|2026: semua tahap habis di hari yang sama · 12.500 tiket|5|SEDANG
+~9–30 Jan (pre-sale) · ~9–22 Feb (undian)|Maybank Marathon|Presale nasabah (Maybank GIFT) · publik lewat undian|2026: 14.100 pelari · info resmi Jan 2027|2|SEDANG
+~27 Jan · 12.00|Pocari Lombok|Situs/IG resmi Pocari Sweat Run|Alternatif berkapasitas lebih besar dari Bandung|3|SEDANG
+~2 Feb · 12.00|Pocari Bandung|Situs/IG resmi Pocari Sweat Run|Kerap habis cepat|4|SEDANG
+~11–13 Feb · 17.00 (EB) · ~29 Apr (pre-sale BCA)|JRF|jakartarunningfestival.id · pre-sale bayar BCA|2026: 37 ribu pelari/48 negara|4|SEDANG
+~20–22 Feb (presale) · ~23 Feb · 10.00|Jogmar|Livin’ by Mandiri · 1 akun = 1 pendaftaran|2026: kuota 10K habis saat dibuka|5|SEDANG
+~1 Apr · 14.00|Alfamart Run|Alfagift · 1 akun = 1 pendaftar|2026: 5.000 slot habis|4|SEDANG
+~10 Jul (ballot)|Bormar|Ballot resmi|2026: kuota 12.500|2|SEDANG
+~14 Jul · 12.00|Milo Jakarta|milo.co.id · buat akun dulu|2026: ±25 ribu pelari|3|SEDANG
+~1–26 Jul · ~28 Jul · 13.00 (EB)|PLN Electric Run|PLN Mobile · token ≥Rp50rb ×8|EB 2024: 2.300 slot habis <1 jam|4|SEDANG
+~12 Agu · 17.00|Merdeka Run|Pantau IG resmi|2026: habis ±2 jam|5|SEDANG
+~7–21 Agu · 09.00|Indomaret Run|Gerai Indomaret (info edisi 2026)|Edisi 2026 di PIK2|3|RENDAH
+~27–28 Agu|Pertamina Eco RunFest|MyPertamina · tukar poin dulu|Target 14 ribu · habis hitungan jam|4|SEDANG
+~15 Sep|Astra Half Marathon|Situs resmi|2026: 6.000 slot|3|SEDANG
+~1–5 Okt|Guardian Run|BRImo (pre-sale) · aplikasi Guardian|2026: target 10.000|3|SEDANG`.split("\n").map(l=>l.split("|"));
+
+const IM={"NLC Borobudur 10K":"nlc-borobudur-10k-2027-kabupaten-magelang","Solo Berlari Gapuro to Gapuro":"solo-berlari-gapuro-to-gapuro-2027","Yogyakarta City 10K Race":"yogyakarta-city-10k-race","Royal Fun Run Trawas":"royal-fun-run-trawas","Terrablue Run":"terrablue-run","Bali 10K":"bali-10k","HIPMI Gresik Run Fest":"hipmi-gresik-run-fest","Slow Jogging Indonesia":"slow-jogging-indonesia","Ciletuh Geopark Run":"ciletuh-geopark-run-2027","Banka Run Fest":"banka-run-fest-2027","HOKIbank Run":"hokibank-run-2027-kota-denpasar","Gajah Run":"gajah-run-2027-kota-surabaya","Jakarta One Running Series: Jakarta Utara":"jakarta-one-running-series-jakarta-utara","Jakarta One Running Series: Jakarta Barat":"jakarta-one-running-series-jakarta-barat","Jakarta One Running Series: Jakarta Timur":"jakarta-one-running-series-jakarta-timur","Jakarta One Running Series: Jakarta Pusat":"jakarta-one-running-series-jakarta-pusat","eLBe Run":"elbe-run","Unicare Circle Sunrise Run":"unicare-circle-sunrise-run","Gardena Celebrace":"gardena-celebrace","Tak Sabar Run":"tak-sabar-run-2027","Sprin Run":"sprin-run","Charity Run Lions Club Pekanbaru":"charity-run-lions-club-pekanbaru-riau-property-x-anak-wisdom-pekanbaru-bersama-indosat-5g","Indonesia Women Half Marathon":"indonesia-women-half-marathon-2027","Deepublish Fun Run":"deepublish-fun-run","KHM Run":"khm-run-2027","Night Beat Run Kediri":"night-beat-run","Maarif Healthy Fest Vol. 2":"maarif-healthy-fest-vol-2","Chernival Unity Run":"chernival-unity-run-2027","Jakarta Ladies Run":"jakarta-ladies-run-2027","EMBA JETBUS Run Malang":"emba-jetbus-run-malang-10k-2027-kota-malang","Batam Fun Run 7.8K":"batam-fun-run-78k","Run Ocan Sport Indonesia":"run-ocan-sport-indonesia","Luwes Fun Run":"luwes-fun-run","Arutmin Borneo Run":"arutmin-borneo-run","Jakarta Party Run":"jakarta-party-run-2026","Maju Run":"maju-run","MR.D.I.Y. Run Yogyakarta":"mrdiy-run-yogyakarta-2027","YBB 6K Fun Run":"ybb-6k-fun-run-2027","Basel Run":"basel-run","Pontianak City Run":"pontianak-city-run-2027","Sincia Run":"sincia-run","City by Cities Series Semarang":"city-by-cities-series-semarang","Run the Island":"run-the-island","Hello Run":"hello-run","EXALTA Funrun":"exalta-2027-funrun","Srengat Fun Run":"srengat-fun-run","Brotoseno Run":"brotoseno-run","JEC Run":"jec-run","Holistic Nature Run":"holistic-nature-run","Sanur Bali International Half Marathon":"sanur-bali-international-half-marathon-2027","Sumatera Ekspres Musi Run":"sumatera-ekspres-musi-run-2027","Solo Imlek Run":"solo-imlek-run-2027","Jakarta Vibes Run":"jakarta-vibes-run","Party Run Fest Blitar":"party-run-fest-blitar","Party Run Semarang":"party-run-semarang","Tring! Golden Run":"tring-golden-run-2027","Night Beat Run Malang":"night-beat-run-2027","Belitong Geopark Run":"belitong-geopark-run-2027","Mangkunegaran Run (Permata Bank MNRN)":"mangkunegaran-run","Tugu Muda Marathon":"tugu-muda-marathon","PGRI Run & Fun Walk":"pgri-run-fun-walk-2026-2027","Bandung Vibes Run":"bandung-vibes-run-2027","Haier Women’s Day Run":"haier-womens-day-run-2027","Makassar Half Marathon":"makassar-half-marathon-2027-kota-makassar","BFI Run":"bfi-run-2027","Jakarta International Marathon (Jakim)":"jakarta-international-marathon-2027","Tangerang City Run Festival":"tangerang-city-run-festival-2027","Majalengka Half Marathon":"majalengka-half-marathon","Jakarta Color Run Festival":"jakarta-color-run-festival-2027","Lake Toba Run":"lake-toba-run-2027","Bromo Marathon":"bromo-marathon-2027","JETE Run":"jete-run-2027","Run’nShine":"runnshine-2027","Solo Run Fest":"solo-run-fest","Alfamart Run":"alfamart-run-2027","Jakarta Running Festival (JRF)":"jakarta-running-festival-2027"};
+const OFF={"Jakarta International Marathon (Jakim)":"https://jakim.id/","Mangkunegaran Run (Permata Bank MNRN)":"https://mangkunegaranrun.id/","Telkomsel Digiland Run":"https://digiland.co.id/","Mandiri Jogja Marathon (Jogmar)":"https://mandirimarathon.co.id/","Maybank Marathon":"https://www.maybank.co.id/maybank-marathon"};
+const NOTE={"Jakarta International Marathon (Jakim)":"Start Monas, finis GBK. Edisi 2026 diikuti 45.500 pelari. Early bird 5K Rp375rb, 10K Rp487,5rb, HM Rp637,5rb, FM Rp750rb (HM/FM khusus WNI).","Mangkunegaran Run (Permata Bank MNRN)":"Bersertifikat AIMS. Start Stadion Manahan, finis Pura Mangkunegaran, Solo. Pendaftaran online lewat mangkunegaranrun.id (biaya layanan Rp5.000). Reguler: HM Rp650rb, 10K Rp450rb, 5K Rp350rb.","Telkomsel Digiland Run":"Berlabel World Athletics Road Race di kawasan GBK. Edisi 2026 memiliki 12.500 pelari dan semua tiket habis di hari yang sama.","Mandiri Jogja Marathon (Jogmar)":"Anggota AIMS, start dan finis di kawasan Candi Prambanan. Pendaftaran biasanya lewat aplikasi Livin’ by Mandiri. Harga 2026: 5K Rp450rb, 10K Rp650rb, HM Rp800rb, FM Rp1 juta.","Maybank Marathon":"Berlabel Elite Label World Athletics, di Gianyar, Bali. Panitia berupaya menambah kuota dan mengkaji format dua hari; informasi lengkap Januari 2027.","Jakarta Running Festival (JRF)":"Berlabel World Athletics Gold; edisi 2026 diikuti sekitar 37 ribu pelari dari 48 negara. Tanggal 21–24 Okt 2027 tercatat di kalender, belum ada rilis resmi penyelenggara.","Bromo Marathon":"Marathon pemandangan di kawasan Bromo, Probolinggo.","Tugu Muda Marathon":"Marathon di Semarang, biaya Rp125rb–Rp650rb.","Pontianak City Run":"Kategori 5K sampai full marathon, biaya Rp98rb–Rp638rb.","Makassar Half Marathon":"Kategori 21K dan 42K, berlangsung 28–30 Mei 2027.","Sanur Bali International Half Marathon":"Half marathon internasional di Sanur, Denpasar."};
+const WM={"Jakarta International Marathon (Jakim)":0,"Mangkunegaran Run (Permata Bank MNRN)":1,"Telkomsel Digiland Run":2,"Maybank Marathon":3,"Pocari Sweat Run Lombok":4,"Pocari Sweat Run Bandung":5,"Jakarta Running Festival (JRF)":6,"Mandiri Jogja Marathon (Jogmar)":7,"Alfamart Run":8,"Bormar (Borobudur Marathon)":9,"Milo Jakarta 10K":10,"PLN Electric Run":11,"Merdeka Run":12,"Indomaret Run":13,"Pertamina Eco RunFest":14,"Astra Half Marathon":15,"Guardian Run":16};
+const CC={"Magelang":[-7.6,110.2],"Surakarta":[-7.57,110.82],"Yogyakarta":[-7.8,110.37],"Mojokerto":[-7.47,112.43],"Depok":[-6.4,106.82],"Bangli":[-8.45,115.35],"Gresik":[-7.16,112.65],"Sleman":[-7.72,110.35],"Sukabumi":[-7.2,106.5],"Belitung":[-2.75,107.65],"Denpasar":[-8.67,115.22],"Surabaya":[-7.28,112.74],"Jakarta Utara":[-6.12,106.88],"Cilacap":[-7.72,109.02],"Batam":[1.1,104.03],"Kab. Semarang":[-7.2,110.45],"Pekanbaru":[0.51,101.45],"Jakarta Pusat":[-6.18,106.83],"Lumajang":[-8.13,113.22],"Kediri":[-7.82,112.01],"Blitar":[-8.1,112.17],"Kab. Blitar":[-8.1,112.17],"Jakarta":[-6.2,106.82],"Malang":[-7.97,112.63],"Majalengka":[-6.84,108.23],"Boyolali":[-7.53,110.6],"Banjarbaru":[-3.45,114.84],"Madiun":[-7.63,111.52],"Klaten":[-7.7,110.6],"Balikpapan":[-1.24,116.83],"Bangka Selatan":[-3.2,106.4],"Pontianak":[-0.03,109.33],"Semarang":[-6.99,110.42],"Badung":[-8.55,115.17],"Kab. Bekasi":[-6.3,107.15],"Bekasi":[-6.24,107],"Kab. Bogor":[-6.6,106.8],"Bogor":[-6.6,106.8],"Nganjuk":[-7.6,111.9],"Bantul":[-7.89,110.33],"Purwakarta":[-6.55,107.44],"Palembang":[-2.99,104.76],"Jakarta Barat":[-6.17,106.76],"Jakarta Timur":[-6.23,106.9],"Tangerang":[-6.17,106.63],"Bandung":[-6.92,107.61],"Makassar":[-5.14,119.41],"Mandalika":[-8.9,116.3],"Gianyar":[-8.54,115.33],"Toba":[2.55,99],"Probolinggo":[-7.9,113],"Tangerang Selatan":[-6.3,106.65],"Salatiga":[-7.33,110.5],"Samarinda":[-0.5,117.15],"Wakatobi":[-5.33,123.6],"Siak":[0.8,102.04],"Sumatera Barat":[-0.1,100.62],"Bintan":[1.1,104.57],"Purwokerto":[-7.42,109.24],"Kulon Progo":[-7.85,110],"Kolaka":[-4.05,121.6],"Jawa Tengah":[-6.95,110.2],"Kebumen":[-7.67,109.65],"Lombok Timur":[-8.55,116.5],"Bali":[-8.55,115.4]};
+function geo(c){if(/BSD/.test(c))return[-6.3,106.64];if(/PIK2/.test(c))return[-6.05,106.62];for(const k of [c,c.replace(/\s*\(.*\)/,""),c.split(",")[0]])if(CC[k])return CC[k];return null}
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const slug=s=>s.toLowerCase().replace(/[’']/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const ord=d=>{const n=parseInt(d);return(!isNaN(n)&&!d.startsWith("~"))?n:d.includes("awal")?5:d.includes("akhir")?27:16};
+D.sort((a,b)=>a.m-b.m||ord(a.d)-ord(b.d));
+const seen={};D.forEach(r=>{let s=slug(r.n);if(seen[s])s+="-"+r.m;seen[s]=1;r.id="race-"+s;r.geo=geo(r.c);r.sx=r.x});
+const isP=r=>r.t==="K"||r.t==="KM",isM=r=>r.t==="M"||r.t==="KM";
+let nn=0;D.forEach(r=>{r.num=(isP(r)||isM(r))?++nn:0});
+const J1=D.filter(r=>r.n.startsWith("Jakarta One Running Series"));
+let S={},db=null,uid=null,view={mode:"kartu",q:"",m:"",r:"",t:"",o:false};
+try{S=JSON.parse(localStorage.getItem("sec27")||"{}")}catch(e){}
+function sec(r){if(r.n in S)return S[r.n]?"1":"";if(r.sx==="?")return J1.some(x=>S[x.n])?"":"?";return r.sx==="1"?"1":""}
+function persist(){try{localStorage.setItem("sec27",JSON.stringify(S))}catch(e){}if(db&&uid)db.doc("data/users/"+uid+"/prefs").set({sec:S}).catch(()=>{})}
+function toggle(r){S[r.n]=sec(r)==="1"?0:1;persist();go()}
+(async()=>{try{const c=window.claude;if(!c)return;db=await c.use("db");const u=await c.use("user");uid=u&&await u.id();if(db&&uid){const s=await db.doc("data/users/"+uid+"/prefs").get();if(s.exists&&s.data().sec){S=Object.assign({},s.data().sec);go()}}}catch(e){}})();
+const dl=r=>r.d+((!r.d.startsWith("~")&&r.d.length<7)?" "+MN[r.m].slice(0,3):"");
+const tags=r=>(isP(r)?'<span class="tg p">★ PILIHAN</span>':"")+(isM(r)?'<span class="tg o">◆ MAJOR</span>':"")+(sec(r)==="1"?'<span class="tg g">✔ SECURED</span>':sec(r)==="?"?'<span class="tg g">SECURED?</span>':"");
+const ckb=r=>{const s=sec(r);return`<button class="ck ${s==="1"?"on":s==="?"?"q":""}" data-s="${esc(r.n)}" title="Tandai secure">✔</button>`};
+function link(r){const o=OFF[r.n],i=IM[r.n];if(o)return{u:o,l:"Buka situs resmi ↗"};if(i)return{u:"https://indonesiamarathon.com/event/"+i,l:"Buka halaman race ↗"};return{u:"https://www.google.com/search?q="+encodeURIComponent(r.n+" 2027 pendaftaran resmi"),l:"Cari info resmi ↗"}}
+function stats(){const c=f=>D.filter(f).length;return`<div class="stats">${[["Total",D.length],["Tanggal pasti",c(r=>r.s==="O")],["Perkiraan",c(r=>r.s==="P")],["★ Pilihan",c(isP)],["◆ Besar",c(isM)],["✔ Secure",c(r=>sec(r)==="1")]].map(a=>`<div class="st"><b>${a[1]}</b><span>${a[0]}</span></div>`).join("")}</div>`}
+const legend='<div class="lg"><span><i style="background:var(--pick)"></i>★ Pilihan saya</span><span><i style="background:var(--maj)"></i>◆ Race besar</span><span><i style="background:var(--chip)"></i>Lainnya</span><span><i style="background:var(--sec)"></i>✔ Secure</span></div>';
+function vCal(){
+ const rows=D.filter(r=>(!view.q||(r.n+" "+r.c).toLowerCase().includes(view.q))&&(!view.m||r.m==view.m)&&(!view.r||r.r===view.r)&&(!view.o||r.s==="O")&&(!view.t||(view.t==="pick"&&isP(r))||(view.t==="major"&&isM(r))||(view.t==="sec"&&sec(r)==="1")));
+ let h=stats()+`<div class="ctl"><input type="search" id="q" placeholder="Cari race atau kota…" value="${esc(view.q)}"><select id="fm"><option value="">Semua bulan</option>${MN.slice(1).map((m,i)=>`<option value="${i+1}"${view.m==i+1?" selected":""}>${m}</option>`).join("")}</select><select id="fr"><option value="">Semua daerah</option>${Object.entries(REG).map(([k,v])=>`<option value="${k}"${view.r===k?" selected":""}>${v}</option>`).join("")}</select><select id="ft">${[["","Semua kategori"],["pick","★ Pilihan saya"],["major","◆ Race besar"],["sec","✔ Sudah secure"]].map(a=>`<option value="${a[0]}"${view.t===a[0]?" selected":""}>${a[1]}</option>`).join("")}</select><label style="display:flex;align-items:center;gap:6px;font-size:13px"><input type="checkbox" id="fo"${view.o?" checked":""}>tanggal pasti</label><span class="seg"><button data-md="kartu" class="${view.mode==="kartu"?"on":""}">Kartu</button><button data-md="chip" class="${view.mode==="chip"?"on":""}">Chip</button></span></div>${legend}`;
+ for(let m=1;m<=12;m++){const g=rows.filter(r=>r.m===m);if(!g.length)continue;h+=`<h2>${MN[m]} 2027 <span>${g.length} race</span></h2>`;
+  h+=view.mode==="chip"?`<div class="chips">${g.map(r=>`<a class="chip ${r.t} ${r.s}" href="#${r.id}">${esc(r.n)}<i>${esc(dl(r))}</i></a>`).join("")}</div>`:
+  g.map(r=>`<div class="r ${r.t} ${r.s}" data-go="${r.id}"><div class="d">${esc(dl(r))}</div><div><div class="n">${esc(r.n)}${tags(r)}</div><div class="mt">${esc(r.c)} · ${REG[r.r]} · ${esc(r.k)}${r.s==="P"?" · perkiraan":""}</div>${r.w?`<div class="w2">${esc(r.w)}</div>`:""}</div>${ckb(r)}</div>`).join("")}
+ return h||'<div class="box">Tidak ada race yang cocok.</div>'}
+function vDet(r){
+ const l=link(r),w=WM[r.n]!==undefined?W[WM[r.n]]:null,s=sec(r);
+ const kind=/42K/.test(r.k)?"full marathon":/21K|Half|HM/.test(r.k+r.n)?"half marathon":/Fun|Party|Color|Vibes|Ladies|Run Fest/.test(r.n)?"fun run":"road run";
+ const desc=`${r.n} adalah ${kind} di ${r.c}, ${REG[r.r]}, ${r.s==="O"?"dijadwalkan pada "+dl(r)+" 2027":"diperkirakan berlangsung "+r.d.replace("~","")+" "+MN[r.m]+" 2027 (berdasarkan pola edisi sebelumnya, belum diumumkan)"}.${r.k&&r.k!=="—"?" Kategori: "+r.k+".":""}`;
+ const j1=r.n.startsWith("Jakarta One Running Series")?`<div class="box"><b>Tahap Jakarta One yang Anda ambil</b><div style="margin-top:8px">${J1.map(x=>`<button class="btn ${sec(x)==="1"?"sec":""}" data-s="${esc(x.n)}">${x.n.split(": ")[1].replace("Jakarta ","")} · ${dl(x)}${sec(x)==="1"?" ✔":""}</button>`).join("")}</div></div>`:"";
+ return`<a class="back" href="#kalender">← Kembali ke kalender</a><div class="hero"><div class="mt">${MN[r.m]} 2027 · ${REG[r.r]}</div><h1>${esc(r.n)}${tags(r)}</h1>
+ <div class="fx"><div><small>Tanggal</small><b>${esc(dl(r))} ${r.s==="P"?"(perkiraan)":"2027"}</b></div><div><small>Lokasi</small><b>${esc(r.c)}</b></div><div><small>Kategori jarak</small><b>${esc(r.k)}</b></div><div><small>Klasifikasi</small><b>${r.t==="KM"?"Pilihan + Major":r.t==="K"?"Pilihan saya":r.t==="M"?"Race besar":"Race lainnya"}</b></div><div><small>Status data</small><b>${r.s==="O"?"Tanggal tercatat":"Perkiraan"}</b></div></div>
+ <p>${esc(desc)}</p>${NOTE[r.n]?`<p>${esc(NOTE[r.n])}</p>`:""}${r.w?`<div class="box"><b>Status pendaftaran:</b> ${esc(r.w)}</div>`:""}
+ ${w?`<div class="box"><b>Prediksi war</b><br>Buka: ${esc(w[0])}<br>Jalur: ${esc(w[2])}<br>Catatan: ${esc(w[3])}<br>Tingkat sulit: <span class="sc">${"●".repeat(+w[4])}${"○".repeat(5-w[4])}</span> · Keyakinan: ${esc(w[5])}</div>`:""}
+ <a class="btn pri" href="${l.u}" target="_blank" rel="noopener noreferrer">${l.l}</a><button class="btn ${s==="1"?"sec":""}" data-s="${esc(r.n)}">${s==="1"?"✔ Sudah secure (klik untuk batalkan)":"Tandai sudah secure"}</button>
+ <p class="mt">${OFF[r.n]?"Tautan menuju situs resmi penyelenggara.":IM[r.n]?"Tautan menuju halaman race di Indonesia Marathon, berisi tautan pendaftaran resmi.":"Belum ada halaman resmi yang terverifikasi; tautan membuka pencarian Google."} Cek ulang tanggal dan harga di sana.</p></div>${j1}`}
+const G={SUMA:"95.3,5.6 96.4,5.3 97.5,5.2 98.2,4.4 98.8,3.9 99.6,3.2 100.4,2.4 101.2,2.2 102,1.7 102.8,1.3 103.4,.6 103.7,-.2 104.2,-1 104.5,-1.9 104.9,-2.6 105.5,-3.5 105.8,-4.6 105.8,-5.8 105.2,-5.85 104.6,-5.7 104,-5.1 103.3,-4.4 102.3,-3.7 101.4,-2.7 100.9,-1.5 100.35,-.7 99.6,.2 99,1 98.4,1.7 97.7,2.4 96.8,3.4 96,4.1",
+JAVA:"105.2,-6.8 105.4,-6.5 105.85,-5.95 106.3,-5.9 106.7,-6.05 106.85,-6 107.3,-5.95 107.9,-6.2 108.3,-6.3 108.7,-6.65 109.2,-6.85 109.7,-6.9 110,-6.85 110.4,-6.95 110.65,-6.45 111,-6.7 111.5,-6.65 112.1,-6.9 112.6,-6.9 112.75,-7.2 112.9,-7.65 113.2,-7.75 114,-7.7 114.4,-8.15 114.45,-8.75 113.9,-8.5 113.5,-8.4 112.7,-8.35 112,-8.3 111.3,-8.25 110.7,-8.15 110.3,-8 109.8,-7.9 109.4,-7.75 108.9,-7.7 108.5,-7.7 107.8,-7.7 107.2,-7.45 106.6,-7.35 106.4,-7 106,-6.9 105.5,-6.85",
+BORN:"109,1.6 110,1.8 111.2,2.2 112.4,3 113.8,4 114.8,5 115.6,5.6 116.6,6.8 117.4,6.9 118,6 117.9,5 118,4.2 117.7,3 117.6,1.8 117.6,1 117.4,0 117,-.6 116.7,-1.3 116.4,-2.4 116.1,-3.3 115.9,-3.9 115.2,-4 114.5,-3.9 113.5,-3.3 112.7,-3.3 111.5,-3.4 110.5,-3 110,-2.4 109.9,-1.5 109.3,-.9 109,-.2 108.9,.6",
+PAPU:"131.2,-.8 132.8,-.4 134,-.9 134.5,-2.5 136.5,-2.2 138.5,-1.8 141,-2.6 141,-9.1 138,-8.3 137.5,-7 135,-4.4 133,-4 132,-2.8",HALM:"127.4,1.2 128.2,1.5 128.6,.6 128.3,-.3 127.7,-.1 127.9,.6",BANG:"105.1,-1.8 105.9,-1.5 106.8,-2 106.6,-3 105.8,-2.7 105.2,-2.4",BELI:"107.5,-2.5 108.2,-2.7 108.1,-3.2 107.5,-3",BALI:"114.45,-8.1 115.1,-8.05 115.7,-8.3 115.7,-8.7 115.2,-8.85 114.6,-8.7",LOMB:"116.05,-8.35 116.55,-8.25 116.75,-8.7 116.5,-9 116.1,-8.9",SUMB:"116.8,-8.5 117.6,-8.2 118.4,-8.2 119,-8.5 118.6,-8.9 117.5,-9 116.8,-8.8",SBA:"119,-9.5 120.2,-9.4 120.9,-9.9 119.8,-10.2",MADU:"112.7,-7 114.1,-7.1 113.9,-7.25 112.7,-7.2",
+ST:[[["120.2,1","121.5,1","123,.7","124.5,1.4","125.1,1.6"],.8],[["120.2,1","120,-.5","120.2,-1.5"],1.2],[["120.8,-1","122.5,-1","123.6,-1.5"],.7],[["120.8,-2","121.8,-3.2","122.4,-4.5"],.9],[["119.5,-1.5","119.6,-3.5","119.5,-5.3"],1.1],[["122.8,-5","122.9,-5.4"],.8],[["119.8,-8.5","121,-8.55","122.2,-8.6","123,-8.4"],.5,"n"],[["123.6,-10.1","125,-9.4","126.8,-8.6"],.6,"n"]]};
+function mapSvg(o,jit,rad){
+ const X=lo=>(lo-o.a)*o.s,Y=la=>(o.b-la)*o.s,W2=(o.c-o.a)*o.s,H2=(o.b-o.e)*o.s;
+ const pl=s=>s.split(" ").map(p=>{const q=p.split(",");return X(+q[0]).toFixed(1)+","+Y(+q[1]).toFixed(1)}).join(" ");
+ const P=(s,c,x)=>`<polygon points="${pl(s)}" fill="${c}" fill-opacity=".38" stroke="${c}" stroke-width=".8"${x||""}/>`;
+ const L=(pts,w,c)=>`<polyline points="${pl(pts.join(" "))}" fill="none" stroke="${c}" stroke-opacity=".38" stroke-width="${w*o.s}" stroke-linecap="round" stroke-linejoin="round"/>`;
+ const cp=(id,a,b)=>`<clipPath id="${id}"><rect x="${X(a)}" y="0" width="${(b-a)*o.s}" height="${H2}"/></clipPath>`;
+ let s=`<svg viewBox="0 0 ${W2} ${H2}" role="img" aria-label="Peta lokasi race"><defs>${cp("c1"+o.k,90,108.7)}${cp("c2"+o.k,108.7,111.4)}${cp("c3"+o.k,111.4,130)}</defs>`;
+ s+=P(G.PAPU,"#94a3b8")+P(G.HALM,"#94a3b8")+P(G.SUMA,RC.SUM)+P(G.BANG,RC.SUM)+P(G.BELI,RC.SUM)+P(G.BORN,RC.KAL)+P(G.MADU,RC.JTM)+P(G.BALI,RC.BNT)+P(G.LOMB,RC.BNT)+P(G.SUMB,RC.BNT)+P(G.SBA,RC.BNT);
+ s+=P(G.JAVA,RC.JBR,` clip-path="url(#c1${o.k})"`)+P(G.JAVA,RC.JTG,` clip-path="url(#c2${o.k})"`)+P(G.JAVA,RC.JTM,` clip-path="url(#c3${o.k})"`);
+ G.ST.forEach(a=>{s+=L(a[0],a[1],a[2]==="n"?RC.BNT:RC.SUL)});
+ const grp={},pts=D.filter(r=>r.geo);
+ pts.forEach(r=>{const k=r.geo[0].toFixed(1)+"_"+r.geo[1].toFixed(1),i=grp[k]=(grp[k]||0)+1,ang=i*2.4,rd=i>1?jit*Math.sqrt(i-1):0;r.p=[X(r.geo[1]+rd*Math.cos(ang)),Y(r.geo[0]+rd*Math.sin(ang))]});
+ pts.filter(r=>!r.num).forEach(r=>{s+=`<a href="#${r.id}"><circle cx="${r.p[0].toFixed(1)}" cy="${r.p[1].toFixed(1)}" r="${rad*.38}" fill="#475569" stroke="#fff" stroke-width=".6"><title>${esc(r.n)}</title></circle></a>`});
+ pts.filter(r=>r.num&&r.t==="M").concat(pts.filter(r=>r.num&&r.t!=="M")).forEach(r=>{const k=r.t==="M"?"var(--maj)":"var(--pick)";s+=`<a href="#${r.id}"><circle cx="${r.p[0].toFixed(1)}" cy="${r.p[1].toFixed(1)}" r="${rad}" fill="${k}" stroke="${r.t==="KM"?"var(--maj)":"#fff"}" stroke-width="${r.t==="KM"?1.6:.8}"><title>${esc(r.n)}</title></circle><text x="${r.p[0].toFixed(1)}" y="${(r.p[1]+rad*.36).toFixed(1)}" text-anchor="middle" style="font-size:${rad*.95}px;${r.t==="M"?"fill:#241600":""}">${r.num}</text></a>`});
+ return s+"</svg>"}
+function vMap(){
+ const key=D.filter(r=>r.num);
+ return`<h2>Peta Indonesia <span>titik bernomor = pilihan & race besar</span></h2>${legend}<div class="map">${mapSvg({a:94.5,b:6.5,c:141.5,e:-10.5,s:20,k:"a"},.3,7)}</div>
+ <h2>Zoom Jawa & Bali <span>warna = pembagian daerah</span></h2><div class="map">${mapSvg({a:104.9,b:-5.3,c:117.5,e:-9.4,s:80,k:"b"},.12,10)}</div>
+ <h2>Kunci nomor</h2><div class="box">${key.map(r=>`<div class="row ${r.t}" data-go="${r.id}"><span><b>${r.num}</b> · ${esc(r.n)}</span><small>${esc(r.c)} · ${esc(dl(r))}</small></div>`).join("")}</div><p class="mt">Peta skematis, bukan skala. Posisi titik = perkiraan kota/kabupaten; ${D.filter(r=>!r.geo).length} race tanpa lokasi jelas tidak muncul. Klik titik untuk membuka detail.</p>`}
+function vReg(){
+ return`<h2>Jumlah race per daerah</h2><div class="reg">${Object.entries(REG).map(([k,v])=>`<div class="rg" style="border-top:4px solid ${RC[k]}"><b>${D.filter(r=>r.r===k).length}</b><span>${v}</span></div>`).join("")}</div>`+
+ Object.entries(REG).map(([k,v])=>{const g=D.filter(r=>r.r===k);return`<h2 style="color:${RC[k]}">${v} <span>${g.length} race</span></h2><div class="box">${g.map(r=>`<div class="row ${r.t}" data-go="${r.id}"><span>${esc(r.n)}${isP(r)?" ★":""}${isM(r)?" ◆":""}${sec(r)==="1"?" ✔":""}</span><small>${esc(r.c)} · ${esc(dl(r))}</small></div>`).join("")}</div>`}).join("")}
+function vWar(){
+ const cnt=[2,2,3,4,0,2,1,0,3,3,1,1],mo=["Nov","Des","Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt"],mx=Math.max(...cnt);
+ const byIdx={};Object.entries(WM).forEach(([k,i])=>{byIdx[i]=D.find(r=>r.n===k)});
+ return`<div class="box">Prediksi kapan pendaftaran dibuka dan seberapa ketat, dari pola war 2026. Titik = tingkat sulit (5 = habis ≤2 jam). RESMI = diumumkan penyelenggara · SEDANG = pola 2026 konsisten · RENDAH = info terbatas. Klik baris untuk detail race.</div>
+ <div class="sx"><table><thead><tr><th>Buka</th><th>Race</th><th>Jalur & aturan</th><th>Catatan</th><th>Sulit</th><th>Yakin</th></tr></thead><tbody>${W.map((w,i)=>`<tr class="lk" data-go="${byIdx[i]?byIdx[i].id:""}"><td>${esc(w[0])}</td><td><b>${esc(w[1])}</b></td><td>${esc(w[2])}</td><td>${esc(w[3])}</td><td class="sc">${"●".repeat(+w[4])}${"○".repeat(5-w[4])}</td><td>${w[5]}</td></tr>`).join("")}</tbody></table></div>
+ <h2>Jumlah war per bulan <span>Nov 2026 – Okt 2027</span></h2><div class="bars">${cnt.map((c,i)=>`<div><i class="${c===mx?"top":""}" style="height:${c*24+2}px"></i>${c}<br>${mo[i]}</div>`).join("")}</div>
+ <div class="box"><b>Zona bentrok</b><ul><li>Akhir Jan–Feb: Pocari Lombok & Bandung, presale Maybank, JRF early bird, Jogmar.</li><li>Jul: Bormar, Milo, PLN.</li><li>Agu: Merdeka Run, Indomaret Run, Pertamina.</li></ul></div>`}
+function vUpd(){return`<div class="box"><b>Update ${UPD}</b><ul>${LOG.map(x=>"<li>"+x+"</li>").join("")}</ul></div><div class="box"><b>Aturan race besar</b><ul><li>◆ Race besar = ada kategori <b>full marathon</b> di jalan raya, atau berlabel World Athletics/AIMS, atau ≥10.000 peserta pada edisi terakhir.</li><li>★ Pilihan saya = daftar yang Anda tentukan, tetap berwarna indigo walau tidak memenuhi aturan; yang memenuhi keduanya diberi cincin kuning dan tag MAJOR.</li><li>Trail dan ultra tidak dimasukkan (maks. marathon).</li></ul></div><div class="box"><b>Cara update</b>: kirim kabar di chat (race baru, tanggal resmi, status). Penanda secure yang Anda klik tersimpan di akun Anda dan tidak perlu lewat chat.</div>`}
+function go(){
+ const h=(location.hash||"#kalender").slice(1),r=D.find(x=>x.id===h);
+ document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+(r?"kalender":h)));
+ $("#v").innerHTML=r?vDet(r):h==="peta"?vMap():h==="daerah"?vReg():h==="war"?vWar():h==="update"?vUpd():vCal();
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(b){e.preventDefault();e.stopPropagation();const r=D.find(x=>x.n===b.dataset.s);if(r)toggle(r);return}
+ const m=e.target.closest("[data-md]");if(m){view.mode=m.dataset.md;go();return}
+ const g=e.target.closest("[data-go]");if(g&&g.dataset.go)location.hash=g.dataset.go});
+document.addEventListener("input",e=>{const i=e.target.id;if(i==="q")view.q=e.target.value.toLowerCase();else if(i==="fm")view.m=e.target.value;else if(i==="fr")view.r=e.target.value;else if(i==="ft")view.t=e.target.value;else if(i==="fo")view.o=e.target.checked;else return;const p=e.target.selectionStart;go();if(i==="q"){const q=$("#q");q.focus();q.setSelectionRange(p,p)}});
+window.addEventListener("hashchange",()=>{go();scrollTo(0,0)});
+$("#upd").textContent=UPD;go();
+</script>
+</body>
+</html>
